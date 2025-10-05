@@ -1,0 +1,8 @@
+<div class="home-container">
+  <h2>Welcome to the Homepage</h2>
+  <div *ngIf="tokenData">
+    <h3>Token Details</h3>
+    <pre>{{ tokenData | json }}</pre>
+  </div>
+  <button (click)="logout()">Logout</button>
+</div>
